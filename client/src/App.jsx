@@ -1,7 +1,9 @@
+
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Header from './components/header';
 import Content from './components/content';
 import Read from './components/read';
+import Create from './components/create';
 import Footer from './components/footer';
 import './App.css';
 
@@ -14,7 +16,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Content />} />
           <Route path="/products" element={<Read />} />
-          <Route path="/create" element={<h2>Add Product</h2>} />
+          <Route path="/create" element={<Create />} />
         </Routes>
 
         <Footer />
