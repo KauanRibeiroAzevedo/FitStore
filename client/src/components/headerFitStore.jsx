@@ -1,4 +1,5 @@
-function Header() {
+
+function HeaderFitStore() {
     return (
         <header>
             <h1>FitStore</h1>
@@ -11,4 +12,4 @@ function Header() {
     );
 }
 
-export default Header;
+export default HeaderFitStore;

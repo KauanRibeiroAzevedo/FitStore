@@ -24,7 +24,6 @@ function Products(props) {
             <div className="product-list">
                 {props.myProducts && props.myProducts.map((product) => (
                     <div className="product-card" key={product._id}>
-
                         {product.image && (
                             <img src={product.image} alt={product.name} />
                         )}

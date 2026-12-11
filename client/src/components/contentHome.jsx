@@ -1,5 +1,5 @@
 
-function Content() {
+function ContentHome() {
     return (
         <main className="home">
             <section className="hero">
@@ -42,4 +42,4 @@ function Content() {
     );
 }
 
-export default Content;
+export default ContentHome;

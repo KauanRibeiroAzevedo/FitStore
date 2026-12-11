@@ -1,4 +1,5 @@
-function Footer() {
+
+function FooterFitStore() {
     return (
         <footer>
             <p>© 2026 FitStore | Fitness Equipment Store</p>
@@ -6,4 +7,4 @@ function Footer() {
     );
 }
 
-export default Footer;
+export default FooterFitStore;

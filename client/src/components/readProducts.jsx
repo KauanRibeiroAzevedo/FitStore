@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from "react";
 import axios from "axios";
-import Products from "./products";
+import Products from "./productsFitStore";
 
 const Read = () => {
     const [myProducts, setProducts] = useState([]);
